@@ -1,0 +1,5 @@
+{
+  "name": "CertifyAuto",
+  "description": "Automated certificate generation system. Upload templates and CSVs to generatel personalized certificates.",
+  "requestFramePermissions": []
+}
